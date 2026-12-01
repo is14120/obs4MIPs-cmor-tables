@@ -133,6 +133,7 @@ source_id['source_id'][key]['source_type'] = 'gridded_insitu'
 source_id['source_id'][key]['source_variables'] = ['tastosanom']
 
 key = 'GREP-ECMWF-3-0'
+source_id['source_id'][key] = {}
 source_id['source_id'][key]['source_name'] = "GREP-ECMWF-3-0"
 source_id['source_id'][key]['source_label'] = 'GREP-ECMWF-3-0'
 source_id['source_id'][key]['release_year'] = '2026'
@@ -144,6 +145,7 @@ source_id['source_id'][key]['source_type'] = 'reanalysis'
 source_id['source_id'][key]['source_variables'] = ['thetao', 'so']
 
 key = 'GREP-CMCC-3-0'
+source_id['source_id'][key] = {}
 source_id['source_id'][key]['source_name'] = "GREP-CMCC-3-0"
 source_id['source_id'][key]['source_label'] = 'GREP-CMCC-3-0'
 source_id['source_id'][key]['release_year'] = '2026'
@@ -155,6 +157,7 @@ source_id['source_id'][key]['source_type'] = 'reanalysis'
 source_id['source_id'][key]['source_variables'] = ['thetao', 'so']
 
 key = 'GREP-MOI-3-0'
+source_id['source_id'][key] = {}
 source_id['source_id'][key]['source_name'] = "GREP-MOI-3-0"
 source_id['source_id'][key]['source_label'] = 'GREP-MOI-3-0'
 source_id['source_id'][key]['release_year'] = '2026'
@@ -166,6 +169,7 @@ source_id['source_id'][key]['source_type'] = 'reanalysis'
 source_id['source_id'][key]['source_variables'] = ['thetao', 'so']
 
 key = 'GREP-UKMO-3-0'
+source_id['source_id'][key] = {}
 source_id['source_id'][key]['source_name'] = "GREP-UKMO-3-0"
 source_id['source_id'][key]['source_label'] = 'GREP-UKMO-3-0'
 source_id['source_id'][key]['release_year'] = '2026'
