@@ -131,3 +131,48 @@ source_id['source_id'][key]['institution_id'] = 'CRU-UEA'
 source_id['source_id'][key]['region'] = ['global']
 source_id['source_id'][key]['source_type'] = 'gridded_insitu'
 source_id['source_id'][key]['source_variables'] = ['tastosanom']
+
+key = 'GREP-ECMWF-3-0'
+source_id['source_id'][key]['source_name'] = "GREP-ECMWF-3-0"
+source_id['source_id'][key]['source_label'] = 'GREP-ECMWF-3-0'
+source_id['source_id'][key]['release_year'] = '2026'
+source_id['source_id'][key]['source_description'] = 'Global Ocean Ensemble Physics Reanalysis Product'
+source_id['source_id'][key]['source_version_number'] = '3'
+source_id['source_id'][key]['institution_id'] = "CMCC-MOI-ECMWF-UKMO-ECCC-CNR = Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)"
+source_id['source_id'][key]['region'] = 'global'
+source_id['source_id'][key]['source_type'] = 'reanalysis'
+source_id['source_id'][key]['source_variables'] = ['thetao', 'so']
+
+key = 'GREP-CMCC-3-0'
+source_id['source_id'][key]['source_name'] = "GREP-CMCC-3-0"
+source_id['source_id'][key]['source_label'] = 'GREP-CMCC-3-0'
+source_id['source_id'][key]['release_year'] = '2026'
+source_id['source_id'][key]['source_description'] = 'Global Ocean Ensemble Physics Reanalysis Product'
+source_id['source_id'][key]['source_version_number'] = '3'
+source_id['source_id'][key]['institution_id'] = "CMCC-MOI-ECMWF-UKMO-ECCC-CNR = Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)"
+source_id['source_id'][key]['region'] = 'global'
+source_id['source_id'][key]['source_type'] = 'reanalysis'
+source_id['source_id'][key]['source_variables'] = ['thetao', 'so']
+
+key = 'GREP-MOI-3-0'
+source_id['source_id'][key]['source_name'] = "GREP-MOI-3-0"
+source_id['source_id'][key]['source_label'] = 'GREP-MOI-3-0'
+source_id['source_id'][key]['release_year'] = '2026'
+source_id['source_id'][key]['source_description'] = 'Global Ocean Ensemble Physics Reanalysis Product'
+source_id['source_id'][key]['source_version_number'] = '3'
+source_id['source_id'][key]['institution_id'] = "CMCC-MOI-ECMWF-UKMO-ECCC-CNR = Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)"
+source_id['source_id'][key]['region'] = 'global'
+source_id['source_id'][key]['source_type'] = 'reanalysis'
+source_id['source_id'][key]['source_variables'] = ['thetao', 'so']
+
+key = 'GREP-UKMO-3-0'
+source_id['source_id'][key]['source_name'] = "GREP-UKMO-3-0"
+source_id['source_id'][key]['source_label'] = 'GREP-UKMO-3-0'
+source_id['source_id'][key]['release_year'] = '2026'
+source_id['source_id'][key]['source_description'] = 'Global Ocean Ensemble Physics Reanalysis Product'
+source_id['source_id'][key]['source_version_number'] = '3'
+source_id['source_id'][key]['institution_id'] = "CMCC-MOI-ECMWF-UKMO-ECCC-CNR = Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)"
+source_id['source_id'][key]['region'] = 'global'
+source_id['source_id'][key]['source_type'] = 'reanalysis'
+source_id['source_id'][key]['source_variables'] = ['thetao', 'so']
+
